@@ -1,0 +1,4 @@
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.125 s -- in demo.ChangeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.35 s -- in demo.AppTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+PASS role separation, live code, host restriction, expiry, redirect, analytics and rollback
